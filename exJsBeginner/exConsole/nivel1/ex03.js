@@ -1,0 +1,1 @@
+// codigo pra mim é uma linguagem que  a gente usa para se comunicar com a maquina
